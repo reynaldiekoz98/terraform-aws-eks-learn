@@ -1,6 +1,15 @@
-> **Note:** This repository was migrated from my old GitHub account and may need adjustment (e.g. credentials, secrets, variables, CI/CD settings, hardcoded paths or endpoints) before it can be used.
+# Terraform AWS EKS Cluster: VPC, Subnets and Worker Nodes
 
-# terraform-aws-eks-learn
+A learning-oriented **Terraform module for Amazon EKS**. It creates the VPC with public and private subnets, security groups, the EKS control plane, a worker group, and an RBAC file for the Kubernetes Dashboard.
+
+**Keywords:** terraform, aws, eks, kubernetes, vpc, infrastructure as code
+
+## What it creates
+- VPC with public and private subnets
+- Security groups
+- EKS cluster and worker node group
+- Kubernetes Dashboard admin RBAC (`kubernetes-dashboard-admin.rbac.yaml`)
+
 an experimental terraform module for creating aws eks cluster 
 
 ## Usage
@@ -44,3 +53,7 @@ MIT Licensed. See LICENSE for full details.
 
 * [Terraform-Learn-EKS(AWS)](https://learn.hashicorp.com/tutorials/terraform/eks?in=terraform/kubernetes)
 * [Terraform-Learn-EKS(AWS) Github](https://github.com/hashicorp/learn-terraform-provision-eks-cluster)
+
+---
+
+> **Note:** This repository was migrated from an older GitHub account. Review credentials, secrets, variables, CI/CD settings, hardcoded paths and endpoints before using it.
